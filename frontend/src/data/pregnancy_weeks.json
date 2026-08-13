@@ -1,0 +1,642 @@
+[
+  {
+    "week": 1,
+    "trimester": 1,
+    "babySize": "Microscopic cell",
+    "lengthCm": "0.01",
+    "weightG": "< 0.01",
+    "babyDevelopment": "Conception takes place during week 1 to 2. The fertilized egg (zygote) begins dividing rapidly as it travels down the fallopian tube toward the uterus.",
+    "motherChanges": "Your body is preparing for pregnancy. Hormonal fluctuations begin as uterine lining thickens in preparation for implantation.",
+    "nutritionTips": "Focus on folate-rich foods (folic acid supplements, spinach, lentils) and stay consistently hydrated.",
+    "checklist": [
+      "Start taking a daily prenatal vitamin with 400-800mcg folic acid",
+      "Cut down on caffeine and eliminate alcohol/nicotine",
+      "Hydrate with at least 8-10 glasses of water daily"
+    ],
+    "milestoneTag": "Journey Begins"
+  },
+  {
+    "week": 2,
+    "trimester": 1,
+    "babySize": "Poppy seed",
+    "lengthCm": "0.1",
+    "weightG": "< 0.01",
+    "babyDevelopment": "The blastocyst implants into the uterine lining. Early embryonic cells begin differentiating into placenta and embryo layers.",
+    "motherChanges": "You may experience mild uterine cramping or light implantation spotting. Basal body temperature remains elevated.",
+    "nutritionTips": "Incorporate complex carbohydrates, iron-rich greens, and gentle whole grains into balanced meals.",
+    "checklist": [
+      "Continue daily prenatal vitamins",
+      "Track dates of your last menstrual period (LMP)",
+      "Establish a relaxing bedtime routine for restful sleep"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 3,
+    "trimester": 1,
+    "babySize": "Vanilla bean seed",
+    "lengthCm": "0.15",
+    "weightG": "< 0.01",
+    "babyDevelopment": "The neural tube is developing, which will form the brain, spinal cord, and central nervous system.",
+    "motherChanges": "HCG levels begin rising rapidly. Early signs like heightened sense of smell and mild tender breasts may appear.",
+    "nutritionTips": "Eat small, frequent snacks rich in protein to keep blood sugar stable and prevent early nausea.",
+    "checklist": [
+      "Keep healthy snacks (nuts, whole grain crackers) close by",
+      "Schedule your initial prenatal intake appointment",
+      "Avoid raw or unpasteurized foods"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 4,
+    "trimester": 1,
+    "babySize": "Sesame seed",
+    "lengthCm": "0.2",
+    "weightG": "< 0.05",
+    "babyDevelopment": "The embryo is developing 3 distinct layers: endoderm (digestive system), mesoderm (heart & circulatory system), and ectoderm (skin & nervous system).",
+    "motherChanges": "A home pregnancy test is typically positive now. You may notice mild fatigue and mood fluctuations due to progesterone.",
+    "nutritionTips": "Prioritize vitamin C (citrus fruits, bell peppers) to boost iron absorption from plant sources.",
+    "checklist": [
+      "Take a home pregnancy test if you haven't already",
+      "Confirm initial prenatal appointment with your healthcare clinic",
+      "Begin a gentle daily walking routine"
+    ],
+    "milestoneTag": "Confirmed Pregnancy"
+  },
+  {
+    "week": 5,
+    "trimester": 1,
+    "babySize": "Apple seed",
+    "lengthCm": "0.3",
+    "weightG": "< 0.1",
+    "babyDevelopment": "The primitive heart begins to form and beat. Arm and leg buds start to emerge from the tiny embryo.",
+    "motherChanges": "Morning sickness, nausea, and frequent urination may begin to show up as HCG surges.",
+    "nutritionTips": "Ginger tea and lemon-infused water can gently ease early morning nausea.",
+    "checklist": [
+      "Drink ginger or peppermint tea for morning queues",
+      "Ensure you are drinking 2.5 to 3 liters of water",
+      "Avoid heavy lifting or strenuous unconditioned exercise"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 6,
+    "trimester": 1,
+    "babySize": "Sweet pea",
+    "lengthCm": "0.6",
+    "weightG": "0.2",
+    "babyDevelopment": "Facial features begin forming with tiny dark spots for eyes and openings for nostrils. The heart pumps at about 100 to 160 beats per minute.",
+    "motherChanges": "Breast tenderness increases. You might feel more fatigued as your circulatory system expands.",
+    "nutritionTips": "Include lean proteins like eggs, poultry, tofu, or legumes to support tissue growth.",
+    "checklist": [
+      "Rest when your body signals tiredness",
+      "Log your daily mood and physical comfort in the app tracker",
+      "Prepare questions for your upcoming 8-week prenatal checkup"
+    ],
+    "milestoneTag": "Heartbeat Formed"
+  },
+  {
+    "week": 7,
+    "trimester": 1,
+    "babySize": "Blueberry",
+    "lengthCm": "1.3",
+    "weightG": "0.5",
+    "babyDevelopment": "Tiny hands and feet are emerging from the limb buds. Brain hemispheres are growing rapidly.",
+    "motherChanges": "You may experience food cravings or strong food aversions. Uterus size has doubled.",
+    "nutritionTips": "B6-rich foods (bananas, avocados, whole grains) help reduce pregnancy-related nausea.",
+    "checklist": [
+      "Keep dried fruits and nuts in your bag for energy boosts",
+      "Practice 5 minutes of deep belly breathing daily",
+      "Maintain consistent oral hygiene and schedule a dental checkup"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 8,
+    "trimester": 1,
+    "babySize": "Raspberry",
+    "lengthCm": "1.6",
+    "weightG": "1.0",
+    "babyDevelopment": "Webbed fingers and toes are separating. Tiny eyelids cover the developing eyes.",
+    "motherChanges": "First prenatal ultrasound visit typically happens around now to confirm gestational age and fetal heartbeat.",
+    "nutritionTips": "Calcium-rich foods (fortified plant milk, yogurt, leafy greens) support skeleton formation.",
+    "checklist": [
+      "Attend 1st trimester confirmation ultrasound visit",
+      "Discuss your family medical history with your care provider",
+      "Wear comfortable, supportive cotton underwear"
+    ],
+    "milestoneTag": "First Ultrasound"
+  },
+  {
+    "week": 9,
+    "trimester": 1,
+    "babySize": "Green grape",
+    "lengthCm": "2.3",
+    "weightG": "2.0",
+    "babyDevelopment": "All essential organs have begun developing. The embryo officially graduates to being called a fetus!",
+    "motherChanges": "Waistline may feel slightly snug, though weight gain remains gradual. Hormonal shifts can affect skin texture.",
+    "nutritionTips": "Ensure adequate dietary fiber (chia seeds, oats, berries) to promote healthy digestion.",
+    "checklist": [
+      "Transition to loose, comfortable waistbands",
+      "Stay active with 15-20 minute gentle daily walks",
+      "Complete routine blood and urine labs if requested by clinic"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 10,
+    "trimester": 1,
+    "babySize": "Kumquat",
+    "lengthCm": "3.1",
+    "weightG": "4.0",
+    "babyDevelopment": "Tiny fingernails and hair follicles begin developing. Vital organs including kidneys and intestine are functioning.",
+    "motherChanges": "Nausea often peaks around week 10 before gradually stabilizing. Blood volume expands significantly.",
+    "nutritionTips": "Focus on iron intake combined with vitamin C to support expanded blood volume.",
+    "checklist": [
+      "Stay hydrated to support increased blood circulation",
+      "Do gentle light stretching or prenatal yoga",
+      "Review safe over-the-counter medication lists with your doctor"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 11,
+    "trimester": 1,
+    "babySize": "Fig",
+    "lengthCm": "4.1",
+    "weightG": "7.0",
+    "babyDevelopment": "Fetus begins spontaneous movement and stretching inside the amniotic sac, though too subtle for mother to feel yet.",
+    "motherChanges": "Energy levels may begin to slowly return. Mood swings tend to even out as placenta takes over hormone production.",
+    "nutritionTips": "Include omega-3 fatty acids (flaxseed, chia, walnuts, safe cooked fish) for fetal brain development.",
+    "checklist": [
+      "Schedule optional first trimester screening tests",
+      "Moisturize skin gently to maintain elasticity",
+      "Track daily hydration goals"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 12,
+    "trimester": 1,
+    "babySize": "Lime",
+    "lengthCm": "5.4",
+    "weightG": "14.0",
+    "babyDevelopment": "Reflexes develop—baby can open and close fingers and curl toes. Reflexive facial muscles form.",
+    "motherChanges": "Uterus moves above the pubic bone, relieving bladder pressure slightly. Risk of early pregnancy loss drops significantly.",
+    "nutritionTips": "Maintain balanced macro-nutrients: lean protein, healthy fats, complex carbs, and colorful vegetables.",
+    "checklist": [
+      "Celebrate reaching the 12-week milestone!",
+      "Share pregnancy news with loved ones if you wish",
+      "Start pelvic floor exercises (kegels)"
+    ],
+    "milestoneTag": "12-Week Milestone"
+  },
+  {
+    "week": 13,
+    "trimester": 2,
+    "babySize": "Peapod",
+    "lengthCm": "7.4",
+    "weightG": "23.0",
+    "babyDevelopment": "Vocal cords develop and unique fingerprints are formed on baby's tiny fingertips.",
+    "motherChanges": "Welcome to the 2nd Trimester! Morning sickness usually fades, bringing renewed energy and appetite.",
+    "nutritionTips": "Capitalize on restored appetite with nutrient-dense meals containing zinc, iron, and magnesium.",
+    "checklist": [
+      "Explore low-impact maternity exercise routines",
+      "Plan comfortable maternity wardrobe pieces",
+      "Maintain consistent sleep schedule"
+    ],
+    "milestoneTag": "2nd Trimester Begins"
+  },
+  {
+    "week": 14,
+    "trimester": 2,
+    "babySize": "Lemon",
+    "lengthCm": "8.7",
+    "weightG": "43.0",
+    "babyDevelopment": "Kidneys produce urine that enters the amniotic fluid. Facial muscles enable squinting and grimacing.",
+    "motherChanges": "Your bump may start becoming visibly noticeable. Energy levels boost as placenta functions at peak efficiency.",
+    "nutritionTips": "Choline (found in eggs, broccoli, beans) supports brain development and neural tube health.",
+    "checklist": [
+      "Take a weekly belly bump milestone photo",
+      "Apply gentle body oils or moisturizers to growing bump",
+      "Enjoy brisk daily outdoor walks for mood and circulation"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 15,
+    "trimester": 2,
+    "babySize": "Apple",
+    "lengthCm": "10.1",
+    "weightG": "70.0",
+    "babyDevelopment": "Baby's skeleton continues ossifying (hardening bones). Fine hair called lanugo covers the body for warmth.",
+    "motherChanges": "Nasal congestion or mild gum sensitivity may occur due to increased blood flow and estrogen.",
+    "nutritionTips": "Maintain soft-brushed dental hygiene and eat vitamin C foods to support gum tissues.",
+    "checklist": [
+      "Use a soft-bristle toothbrush and warm saltwater rinse if gums feel tender",
+      "Stay active with swimming or prenatal pilates",
+      "Keep water intake above 2.5L daily"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 16,
+    "trimester": 2,
+    "babySize": "Avocado",
+    "lengthCm": "11.6",
+    "weightG": "100.0",
+    "babyDevelopment": "Eyes can make slow movements behind closed eyelids. Muscles in back and neck strengthen.",
+    "motherChanges": "You may begin feeling light flutters called 'quickening' (first fetal movements) in the lower abdomen.",
+    "nutritionTips": "Magnesium (pumpkin seeds, almonds, dark leafy greens) helps prevent leg cramps.",
+    "checklist": [
+      "Note down any tiny flutter sensations in your journal",
+      "Practice sleeping on your side with a supportive pillow between knees",
+      "Schedule mid-pregnancy anatomy scan (weeks 18-22)"
+    ],
+    "milestoneTag": "First Flutters"
+  },
+  {
+    "week": 17,
+    "trimester": 2,
+    "babySize": "Turnip",
+    "lengthCm": "13.0",
+    "weightG": "140.0",
+    "babyDevelopment": "Adipose fat tissue begins accumulating under skin to assist in heat regulation and metabolism.",
+    "motherChanges": "Appetite increases. You might notice joint looseness due to the hormone relaxin preparing your pelvis.",
+    "nutritionTips": "Pair protein with complex carbohydrates for steady sustained energy throughout the day.",
+    "checklist": [
+      "Wear supportive shoes with proper arch support",
+      "Maintain steady posture while sitting and standing",
+      "Continue daily pelvic floor strengthening"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 18,
+    "trimester": 2,
+    "babySize": "Artichoke",
+    "lengthCm": "14.2",
+    "weightG": "190.0",
+    "babyDevelopment": "Auditory system develops—baby can hear sounds like your heartbeat, blood flow, and loud exterior sounds.",
+    "motherChanges": "Blood pressure drops slightly in mid-pregnancy; avoid standing up too fast to prevent dizziness.",
+    "nutritionTips": "Iron-rich meals (beans, lentils, spinach, lean meats) prevent maternal anemia.",
+    "checklist": [
+      "Talk or play soothing music for your baby",
+      "Change positions slowly when standing up from bed or chair",
+      "Prepare for the mid-trimester anatomy scan"
+    ],
+    "milestoneTag": "Hearing Developed"
+  },
+  {
+    "week": 19,
+    "trimester": 2,
+    "babySize": "Mango",
+    "lengthCm": "15.3",
+    "weightG": "240.0",
+    "babyDevelopment": "Vernix caseosa (a protective waxy coating) forms on skin to safeguard it from amniotic fluid exposure.",
+    "motherChanges": "Abdominal ligament stretch sensations (round ligament pain) may produce brief sharp side twinges.",
+    "nutritionTips": "Hydrate adequately and include potassium-rich foods (bananas, sweet potatoes) to support muscle tone.",
+    "checklist": [
+      "Use warm compresses or gentle warm baths for ligament twinges",
+      "Rest with elevated feet when sitting",
+      "Track daily physical comfort levels"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 20,
+    "trimester": 2,
+    "babySize": "Banana",
+    "lengthCm": "25.6",
+    "weightG": "300.0",
+    "babyDevelopment": "Halfway mark! Baby is swallowing amniotic fluid and practicing digestive system functions.",
+    "motherChanges": "Top of uterus reaches the belly button. Fetal movements become distinct kicks and nudges.",
+    "nutritionTips": "Focus on nutrient-dense meals containing calcium, vitamin D, and iron for bone density.",
+    "checklist": [
+      "Complete mid-pregnancy Anatomy Scan ultrasound",
+      "Celebrate reaching the 20-Week Halfway Milestone!",
+      "Start thinking about birth preferences and care plan"
+    ],
+    "milestoneTag": "Anatomy Scan / Halfway"
+  },
+  {
+    "week": 21,
+    "trimester": 2,
+    "babySize": "Carrot",
+    "lengthCm": "26.7",
+    "weightG": "360.0",
+    "babyDevelopment": "Taste buds develop on tongue. Baby can taste variations in amniotic fluid based on mother's diet.",
+    "motherChanges": "Skin stretch marks may appear on belly, hips, or breasts as body expands naturally.",
+    "nutritionTips": "Healthy fats (avocado, olive oil, nuts) nourish skin elasticity from within.",
+    "checklist": [
+      "Eat a diverse palette of wholesome fresh foods",
+      "Apply moisturizing cream to abdomen and thighs",
+      "Do 20 minutes of comfortable daily movement"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 22,
+    "trimester": 2,
+    "babySize": "Spaghetti squash",
+    "lengthCm": "27.8",
+    "weightG": "430.0",
+    "babyDevelopment": "Eyes have fully formed, though irises lack pigment. Tactile sense allows baby to feel their own face.",
+    "motherChanges": "Uterine growth exerts pressure on back muscles. Backache may be managed with proper posture.",
+    "nutritionTips": "Include anti-inflammatory foods (berries, turmeric, leafy greens) to comfort joints.",
+    "checklist": [
+      "Practice side-sleeping with supportive body pillows",
+      "Maintain low-impact exercises like prenatal yoga",
+      "Schedule glucose screening visit with clinic (weeks 24-28)"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 23,
+    "trimester": 2,
+    "babySize": "Eggplant",
+    "lengthCm": "28.9",
+    "weightG": "500.0",
+    "babyDevelopment": "Lungs develop surfactant-producing cells, essential for lung inflation after birth.",
+    "motherChanges": "Mild ankle or foot swelling (edema) can occur after standing; elevate feet periodically.",
+    "nutritionTips": "Reduce excess sodium and drink plenty of water to minimize fluid retention.",
+    "checklist": [
+      "Elevate legs above heart level for 15 minutes when resting",
+      "Wear loose, non-restrictive footwear",
+      "Check in on your mental wellness score daily"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 24,
+    "trimester": 2,
+    "babySize": "Ears of corn",
+    "lengthCm": "30.0",
+    "weightG": "600.0",
+    "babyDevelopment": "Viability milestone: Fetal brain matures rapidly and inner ear balance centers function.",
+    "motherChanges": "Routine gestational diabetes screening (glucose test) is typically conducted between weeks 24 and 28.",
+    "nutritionTips": "Eat complex fiber-rich carbs before glucose testing for steady metabolic response.",
+    "checklist": [
+      "Attend 24-28 week glucose screening checkup",
+      "Monitor baby's sleep/wake kick patterns",
+      "Review emergency contact numbers with clinic"
+    ],
+    "milestoneTag": "Viability Milestone"
+  },
+  {
+    "week": 25,
+    "trimester": 2,
+    "babySize": "Rutabaga",
+    "lengthCm": "34.6",
+    "weightG": "660.0",
+    "babyDevelopment": "Capillaries form under skin, giving baby a pinkish hue. Nostrils open and practice breathing motions.",
+    "motherChanges": "Hormones may slow digestion, leading to occasional heartburn or indigestion.",
+    "nutritionTips": "Eat smaller, more frequent meals; avoid lying down immediately after eating.",
+    "checklist": [
+      "Avoid eating large heavy meals within 2 hours of bedtime",
+      "Sip chamomile or ginger tea for digestive comfort",
+      "Keep up with daily walk goals"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 26,
+    "trimester": 2,
+    "babySize": "Scallion / Zucchini",
+    "lengthCm": "35.6",
+    "weightG": "760.0",
+    "babyDevelopment": "Eyes open for the first time! Brain waves display response to external auditory stimuli.",
+    "motherChanges": "You may experience Braxton Hicks practice contractions (painless tightening of uterus).",
+    "nutritionTips": "Hydrate immediately when experiencing practice contractions to keep uterine muscle relaxed.",
+    "checklist": [
+      "Drink a glass of water when feeling mild tightening",
+      "Practice deep rhythmic relaxation breathing",
+      "Prepare nursery or resting space arrangements"
+    ],
+    "milestoneTag": "Eyes Open"
+  },
+  {
+    "week": 27,
+    "trimester": 2,
+    "babySize": "Cauliflower",
+    "lengthCm": "36.6",
+    "weightG": "875.0",
+    "babyDevelopment": "Lungs continue maturing. Baby experiences regular sleep cycles and may hiccup rhythmically.",
+    "motherChanges": "End of 2nd Trimester! You may feel rhythmic tiny pops in your belly when baby hiccups.",
+    "nutritionTips": "Ensure steady intake of calcium, magnesium, and protein to support late fetal growth.",
+    "checklist": [
+      "Reflect on 2nd trimester achievements",
+      "Research child birth educational resources",
+      "Check off all weekly self-care goals"
+    ],
+    "milestoneTag": "2nd Trimester Complete"
+  },
+  {
+    "week": 28,
+    "trimester": 3,
+    "babySize": "Kabocha squash",
+    "lengthCm": "37.6",
+    "weightG": "1000.0",
+    "babyDevelopment": "Welcome to the 3rd Trimester! Baby weighs about 1kg (2.2 lbs) and can blink their eyelashes.",
+    "motherChanges": "Backache and fatigue may return as bump grows larger. Rh-negative mothers receive Anti-D shot if applicable.",
+    "nutritionTips": "Iron-dense foods are vital now to support high fetal iron storage for post-birth.",
+    "checklist": [
+      "Begin 3rd trimester care routine",
+      "Track daily fetal movement / kick counts once or twice a day",
+      "Schedule bi-weekly 3rd trimester clinic visits"
+    ],
+    "milestoneTag": "3rd Trimester Begins"
+  },
+  {
+    "week": 29,
+    "trimester": 3,
+    "babySize": "Butternut squash",
+    "lengthCm": "38.6",
+    "weightG": "1150.0",
+    "babyDevelopment": "Brain growth accelerates dramatically, forming complex neural connections and memory pathways.",
+    "motherChanges": "Pressure on ribcage and stomach may cause shortness of breath or quick fullness while eating.",
+    "nutritionTips": "Divide daily food intake into 5-6 small nutrient-dense mini-meals.",
+    "checklist": [
+      "Eat small frequent meals to prevent feeling overly full",
+      "Maintain upright posture when sitting to give lungs room",
+      "Pack a mental health rest window into each afternoon"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 30,
+    "trimester": 3,
+    "babySize": "Large cabbage",
+    "lengthCm": "39.9",
+    "weightG": "1300.0",
+    "babyDevelopment": "Red blood cells are now produced mainly by baby's bone marrow rather than spleen.",
+    "motherChanges": "Sleep may become challenging due to belly size; body pillows offer essential hip and back support.",
+    "nutritionTips": "Avoid caffeine in the afternoon/evening; focus on calming magnesium before bed.",
+    "checklist": [
+      "Arrange sleeping pillows to support belly and back",
+      "Keep bedroom cool and dark for optimal rest",
+      "Discuss labor signs with your midwife or doctor"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 31,
+    "trimester": 3,
+    "babySize": "Coconut",
+    "lengthCm": "41.1",
+    "weightG": "1500.0",
+    "babyDevelopment": "Baby can process information from all 5 senses. Subcutaneous fat plumps up skin folds.",
+    "motherChanges": "Breasts may secrete colostrum (pre-milk fluid rich in antibodies).",
+    "nutritionTips": "Stay hydrated and eat protein-rich foods to support antibody-rich colostrum production.",
+    "checklist": [
+      "Use nursing pads if experiencing mild colostrum leakage",
+      "Practice gentle pelvic rocking exercises",
+      "Complete hospital or birth center registration"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 32,
+    "trimester": 3,
+    "babySize": "Jicama",
+    "lengthCm": "42.4",
+    "weightG": "1700.0",
+    "babyDevelopment": "Toenails and fingernails have fully grown to the tips of digits. Baby practices breathing movements.",
+    "motherChanges": "Uterus sits 5 inches above navel. You may experience increased pelvic pressure.",
+    "nutritionTips": "Ensure adequate Vitamin K (leafy greens, broccoli) to support normal blood clotting.",
+    "checklist": [
+      "Confirm transportation and hospital route plans",
+      "Keep hospital contact numbers readily accessible",
+      "Review newborn care basics"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 33,
+    "trimester": 3,
+    "babySize": "Pineapple",
+    "lengthCm": "43.7",
+    "weightG": "1900.0",
+    "babyDevelopment": "Baby's immune system matures as maternal antibodies are actively transferred across placenta.",
+    "motherChanges": "Amniotic fluid volume peaks around now. Space inside uterus feels snug, kicks feel like strong rolls.",
+    "nutritionTips": "Continue drinking at least 2.5-3L water daily to maintain amniotic fluid balance.",
+    "checklist": [
+      "Monitor baby's active rolling movements daily",
+      "Prepare a preliminary packing list for hospital bag",
+      "Perform perineal massage techniques if recommended by provider"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 34,
+    "trimester": 3,
+    "babySize": "Cantaloupe",
+    "lengthCm": "45.0",
+    "weightG": "2100.0",
+    "babyDevelopment": "Central nervous system and lungs reach high maturity level. Vernix coating thickens.",
+    "motherChanges": "Fatigue may increase. Group B Strep (GBS) swab testing is scheduled between weeks 35 and 37.",
+    "nutritionTips": "Focus on easily digestible foods high in fiber to keep bowels moving comfortably.",
+    "checklist": [
+      "Schedule Group B Strep (GBS) screening visit",
+      "Prepare home postpartum comfort supplies",
+      "Rest with legs elevated whenever possible"
+    ],
+    "milestoneTag": null
+  },
+  {
+    "week": 35,
+    "trimester": 3,
+    "babySize": "Honeydew melon",
+    "lengthCm": "46.2",
+    "weightG": "2400.0",
+    "babyDevelopment": "Kidneys are fully developed and liver can process some metabolic waste products.",
+    "motherChanges": "Baby may begin settling downward into the pelvis (lightening), easing breathing pressure.",
+    "nutritionTips": "Eat high-energy nutrient snacks (dates, oats, nut butter) to build energy reserves for labor.",
+    "checklist": [
+      "Finalize hospital bag packing (clothing, toiletries, newborn outfit)",
+      "Confirm infant car seat installation",
+      "Review labor stages and breathing techniques"
+    ],
+    "milestoneTag": "Birth Preparation"
+  },
+  {
+    "week": 36,
+    "trimester": 3,
+    "babySize": "Romaine lettuce bunch",
+    "lengthCm": "47.4",
+    "weightG": "2600.0",
+    "babyDevelopment": "Baby gains about 200-250 grams per week. Lanugo hair sheds into amniotic fluid.",
+    "motherChanges": "Weekly prenatal visits begin now. Pelvic discomfort may increase as baby engages in pelvis.",
+    "nutritionTips": "Eat dates (4-6 daily) if approved by provider, associated with favorable cervical readiness.",
+    "checklist": [
+      "Attend weekly prenatal checkup",
+      "Practice labor comfort measures with your birth partner",
+      "Keep phone charged and emergency contacts on speed dial"
+    ],
+    "milestoneTag": "Weekly Prenatal Visits"
+  },
+  {
+    "week": 37,
+    "trimester": 3,
+    "babySize": "Swiss chard / Papaya",
+    "lengthCm": "48.6",
+    "weightG": "2850.0",
+    "babyDevelopment": "Early Term! Baby's organs are mature enough for life outside the womb.",
+    "motherChanges": "Mucus plug may pass, indicating cervical changes. Contractions may become more noticeable.",
+    "nutritionTips": "Stay well-hydrated and consume light energy-dense foods.",
+    "checklist": [
+      "Recognize true labor signs (consistent contractions 5 mins apart)",
+      "Ensure car seat is installed and inspected",
+      "Rest as much as possible between daily activities"
+    ],
+    "milestoneTag": "Early Term"
+  },
+  {
+    "week": 38,
+    "trimester": 3,
+    "babySize": "Leek / Winter squash",
+    "lengthCm": "49.8",
+    "weightG": "3100.0",
+    "babyDevelopment": "Baby's firm grasp develops and eye color is usually blue/gray, settling months after birth.",
+    "motherChanges": "Cervix begins thinning (effacement) and opening (dilation). You may feel intense pelvic pressure.",
+    "nutritionTips": "Sip electrolyte fluids or coconut water to maintain optimal stamina.",
+    "checklist": [
+      "Double-check hospital bag in the vehicle",
+      "Practice deep slow exhale breathing",
+      "Sleep and rest whenever tired"
+    ],
+    "milestoneTag": "Full Term"
+  },
+  {
+    "week": 39,
+    "trimester": 3,
+    "babySize": "Mini watermelon",
+    "lengthCm": "50.7",
+    "weightG": "3300.0",
+    "babyDevelopment": "Full Term! Baby's brain continues developing. Physical growth is complete and ready for birth.",
+    "motherChanges": "Spontaneous labor can begin at any time. Water breaking (amniotic sac rupture) may occur.",
+    "nutritionTips": "Eat light, easily digestible meals so stomach remains comfortable during labor onset.",
+    "checklist": [
+      "Stay calm and rest at home until labor active phase begins",
+      "Time contraction frequency and duration using app or timer",
+      "Contact care clinic or birth center when contractions follow 5-1-1 rule"
+    ],
+    "milestoneTag": "Ready for Delivery"
+  },
+  {
+    "week": 40,
+    "trimester": 3,
+    "babySize": "Watermelon",
+    "lengthCm": "51.2",
+    "weightG": "3500.0",
+    "babyDevelopment": "Happy Due Date Week! Baby is ready to meet the world.",
+    "motherChanges": "Arrival of your estimated due date. If baby hasn't arrived yet, provider will monitor well-being closely.",
+    "nutritionTips": "Keep hydrated with clear liquids, broth, and herbal teas. Focus on calm emotional presence.",
+    "checklist": [
+      "Maintain open communication with your care provider",
+      "Celebrate your journey and rest in anticipation of baby's arrival",
+      "Prepare for immediate skin-to-skin contact and early feeding"
+    ],
+    "milestoneTag": "Due Date / Delivery"
+  }
+]

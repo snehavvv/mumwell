@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   MUMHEALTH DESIGN SYSTEM — Clean & Peaceful Maternal Wellness
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  --canvas: #fdfbf7;
+  --card-bg: #ffffff;
+  --cream: #f9f5f0;
+  --sand: #ede6dd;
+  --espresso: #2c221e;
+  --mocha: #594a42;
+  --taupe: #8c7a70;
+  --gold: #c99f7e;
+  --gold-light: #e8d0bd;
+  --gold-dark: #a67c5b;
+  --sage: #7c9082;
+  --terracotta: #c4715a;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-heading: 'Playfair Display', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--canvas) !important;
+  color: var(--espresso) !important;
+  font-family: var(--font-sans) !important;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   HERO BANNER & CONTAINER FIXED STYLES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.hero-banner-container {
+  background: linear-gradient(135deg, #1c1614 0%, #2c221e 50%, #3d2b1f 100%) !important;
+  color: #ffffff !important;
+  border-radius: 2rem !important;
+  padding: 2rem !important;
+  box-shadow: 0 16px 40px rgba(44, 34, 30, 0.12) !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.hero-banner-container h1,
+.hero-banner-container h2,
+.hero-banner-container .display-title {
+  color: #ffffff !important;
+  font-family: var(--font-display) !important;
+}
+
+.hero-banner-container p {
+  color: rgba(255, 255, 255, 0.90) !important;
+}
+
+.hero-image-box {
+  width: 100% !important;
+  max-width: 280px !important;
+  height: 280px !important;
+  border-radius: 1.5rem !important;
+  overflow: hidden !important;
+  position: relative !important;
+  border: 1px solid rgba(255, 255, 255, 0.20) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.30) !important;
+  margin: 0 auto !important;
+}
+
+.hero-image-box img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   PEACEFUL CARDS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.peaceful-card {
+  background: #ffffff !important;
+  border: 1px solid rgba(212, 196, 180, 0.45) !important;
+  border-radius: 1.5rem !important;
+  box-shadow: 0 4px 16px rgba(44, 34, 30, 0.04) !important;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.peaceful-card-interactive:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 12px 28px rgba(44, 34, 30, 0.08) !important;
+  border-color: rgba(201, 159, 126, 0.6) !important;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  border-radius: 1.5rem !important;
+  box-shadow: 0 8px 32px rgba(44, 34, 30, 0.06) !important;
+}
+
+.glass-card-dark {
+  background: rgba(44, 34, 30, 0.85) !important;
+  backdrop-filter: blur(16px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 1.5rem !important;
+  color: #ffffff !important;
+}
+
+.eyebrow-label {
+  font-family: var(--font-sans) !important;
+  font-size: 0.68rem !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.12em !important;
+  color: var(--gold-dark) !important;
+}
+
+.section-heading {
+  font-family: var(--font-heading) !important;
+  color: var(--espresso) !important;
+  font-weight: 600 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BUTTONS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.btn-peaceful-gold {
+  background: linear-gradient(135deg, #c99f7e 0%, #a67c5b 100%) !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  border-radius: 9999px !important;
+  padding: 0.7rem 1.5rem !important;
+  font-size: 0.82rem !important;
+  box-shadow: 0 6px 20px rgba(201, 159, 126, 0.30) !important;
+  border: none !important;
+  cursor: pointer !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-peaceful-gold:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(201, 159, 126, 0.45) !important;
+}
+
+.btn-peaceful-ghost {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #ffffff !important;
+  font-weight: 500 !important;
+  border-radius: 9999px !important;
+  padding: 0.7rem 1.5rem !important;
+  font-size: 0.82rem !important;
+  border: 1px solid rgba(255, 255, 255, 0.30) !important;
+  cursor: pointer !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-peaceful-ghost:hover {
+  background: rgba(255, 255, 255, 0.25) !important;
+  transform: translateY(-1px);
+}
+
+.badge-gold {
+  background-color: #f7eedf !important;
+  color: #8c5e38 !important;
+  border: 1px solid rgba(201, 159, 126, 0.3) !important;
+  font-weight: 600 !important;
+}
+
+.badge-sage {
+  background-color: #edf3ef !important;
+  color: #435b4b !important;
+  border: 1px solid rgba(124, 144, 130, 0.3) !important;
+  font-weight: 600 !important;
+}
+
+.badge-terracotta {
+  background-color: #fbf0ec !important;
+  color: #a34833 !important;
+  border: 1px solid rgba(196, 113, 90, 0.3) !important;
+  font-weight: 600 !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   MARQUEE
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.marquee-container {
+  overflow: hidden !important;
+  background: var(--espresso) !important;
+  border-radius: 1.25rem !important;
+  padding: 0.75rem 0 !important;
+}
+
+.marquee-content {
+  display: flex !important;
+  white-space: nowrap !important;
+  gap: 3rem !important;
+  animation: marquee-slide 32s linear infinite !important;
+}
+
+@keyframes marquee-slide {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
